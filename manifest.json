@@ -1,0 +1,23 @@
+{
+  "name": "ỨNG DỤNG DẠY VÀ HỌC TOÁN LỚP 4",
+  "short_name": "Toán Lớp 4",
+  "description": "Một ứng dụng React giúp chuyển đổi các bài toán có lời văn lớp 4 thành hình ảnh minh họa và lời thoại sống động, được tạo bởi Thầy Nguyễn Đức Duy.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#f0f9ff",
+  "theme_color": "#2563eb",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "/icons/icon-192x192.png",
+      "type": "image/png",
+      "sizes": "192x192"
+    },
+    {
+      "src": "/icons/icon-512x512.png",
+      "type": "image/png",
+      "sizes": "512x512"
+    }
+  ]
+}

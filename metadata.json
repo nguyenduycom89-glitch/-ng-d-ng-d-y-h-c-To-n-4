@@ -1,0 +1,7 @@
+{
+  "name": "AI Trợ lý Dạy & Học Toán Lớp 4",
+  "description": "Ứng dụng AI giúp giáo viên tạo bài tập toán có lời văn kèm hình ảnh, lời thoại và giúp học sinh luyện tập một cách tương tác.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
